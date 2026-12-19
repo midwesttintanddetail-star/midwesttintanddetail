@@ -351,6 +351,8 @@ dialog button{position:fixed;top:18px;right:18px;width:48px;height:48px;border-r
 .callbox{display:flex;gap:16px;align-items:center;margin-top:20px;padding:18px 20px;border-radius:18px;border:2px solid var(--b);background:linear-gradient(135deg,rgba(0,174,249,.2),rgba(0,174,249,.06));box-shadow:0 0 28px rgba(0,174,249,.25)}
 .callbox p{margin:0;font:400 16px/1.5 Inter,sans-serif;color:#fff}.callbox b{display:block;font:800 italic 22px/1.15 Archivo,sans-serif;font-stretch:75%;text-transform:uppercase;color:#ffc93c;margin-bottom:4px}
 .callbox a{color:var(--b);font-weight:700;white-space:nowrap}.cb-i{flex:none;display:grid;place-items:center;width:54px;height:54px;border-radius:50%;background:var(--b);color:#03121d}.cb-i svg{width:26px;height:26px}
+.fl .opt{font-style:normal;color:var(--mu);letter-spacing:.08em;text-transform:none}
+textarea{resize:vertical;min-height:96px}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 #qf{scroll-margin-top:16px}
 .pane{display:none}.pane.on{display:block}
@@ -402,7 +404,10 @@ input:focus,textarea:focus{border-color:var(--b);outline:none;box-shadow:0 0 0 3
       <div class="pane">
         <p class="mono q">What are you driving?</p>
         <div class="f2">
-          <label class="fl mono full">Year, make and model<input id="f-car" name="vehicle" autocomplete="off" placeholder="2024 Chevy Tahoe" maxlength="80" required></label>
+          <label class="fl mono">Year <em class="opt">(optional)</em><input id="f-year" name="year" inputmode="numeric" maxlength="4" placeholder="2024" autocomplete="off"></label>
+          <label class="fl mono">Make <em class="opt">(optional)</em><input id="f-make" name="make" placeholder="Chevrolet" maxlength="40" autocomplete="off"></label>
+          <label class="fl mono full">Model <em class="opt">(optional)</em><input id="f-model" name="model" placeholder="Tahoe" maxlength="40" autocomplete="off"></label>
+          <label class="fl mono full">Anything else you'd like to mention? <em class="opt">(optional)</em><textarea id="f-notes" name="notes" rows="3" maxlength="1000" placeholder="Shade you want, timing, questions"></textarea></label>
         </div>
       </div>
       <div class="pane">
@@ -574,7 +579,7 @@ const panes=[...qf.querySelectorAll('.pane')],sl=[...document.querySelectorAll('
 let step=0;
 const picked=()=>O1.filter(o=>document.getElementById(o[0]).checked).map(o=>o[0]);
 const val=i=>document.getElementById(i).value.trim(),LAST=2;
-const valid=()=>{if(step===0)return picked().length>0;if(step===1)return val('f-car').length>1;return !!val('f-name')&&val('f-phone').replace(/\D/g,'').length>=10};
+const valid=()=>{if(step===0)return picked().length>0;if(step===1)return true;return !!val('f-name')&&val('f-phone').replace(/\D/g,'').length>=10};
 const show=()=>{panes.forEach((p,i)=>p.classList.toggle('on',i===step));sl.forEach((l,i)=>{l.classList.toggle('on',i===step);l.classList.toggle('done',i<step)});bk.style.visibility=step?'visible':'hidden';nx.textContent=step===LAST?'Send my request':'Continue →';nx.disabled=!valid()};
 qf.addEventListener('input',()=>{nx.disabled=!valid()});
 qf.addEventListener('change',()=>{nx.disabled=!valid()});
@@ -586,8 +591,8 @@ const CB='<div class="callbox"><span class="cb-i" aria-hidden="true"><svg viewBo
 const done=(name,note)=>{qf.innerHTML='<p class="mono q">Thanks, '+name.replace(/[<>&"]/g,'')+'! We got your request.</p>'+CB+(note?'<p class="mono" style="margin-top:16px;color:var(--mu);font-size:11px">'+note+'</p>':'');qf.scrollIntoView({block:'start'})};
 nx.addEventListener('click',async()=>{if(!valid())return;if(step<LAST){step++;qs.textContent='';show();return}
 if(val('f-hp')){done(val('f-name'));return}
-const data={services:O1.filter(o=>picked().includes(o[0])).map(o=>o[1]).join(', '),vehicle:val('f-car'),first_name:val('f-name'),phone:val('f-phone'),page:location.href.split('?')[0]};
-const payload={access_key:FORM_KEY,subject:'New quote request: '+data.first_name+' · '+data.vehicle,from_name:'Midwest Tint & Detail website',botcheck:'',Services:data.services,Vehicle:data.vehicle,'First name':data.first_name,Phone:data.phone,Page:data.page};
+const data={services:O1.filter(o=>picked().includes(o[0])).map(o=>o[1]).join(', '),vehicle:[val('f-year'),val('f-make'),val('f-model')].filter(Boolean).join(' '),year:val('f-year'),make:val('f-make'),model:val('f-model'),notes:val('f-notes'),first_name:val('f-name'),phone:val('f-phone'),page:location.href.split('?')[0]};
+const payload={access_key:FORM_KEY,subject:'New quote request: '+data.first_name+(data.vehicle?' · '+data.vehicle:''),from_name:'Midwest Tint & Detail website',botcheck:'',Services:data.services,Year:data.year||'-',Make:data.make||'-',Model:data.model||'-',Notes:data.notes||'-','First name':data.first_name,Phone:data.phone,Page:data.page};
 qs.style.color='var(--b)';
 if(!LIVE){done(data.first_name,'Preview only: requests are sent from the live site at midwesttintdetail.com. Nothing was sent.');return}
 nx.disabled=true;qs.textContent='Sending…';
