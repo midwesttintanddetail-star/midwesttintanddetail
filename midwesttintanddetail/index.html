@@ -579,17 +579,19 @@ const show=()=>{panes.forEach((p,i)=>p.classList.toggle('on',i===step));sl.forEa
 qf.addEventListener('input',()=>{nx.disabled=!valid()});
 qf.addEventListener('change',()=>{nx.disabled=!valid()});
 qf.addEventListener('submit',e=>e.preventDefault());
-/* at launch, set FORM_URL to the mail service that forwards requests to the shop Gmail */
-const FORM_URL='';
+/* quote requests go to the shop Gmail through Web3Forms (public form key) */
+const FORM_URL='https://api.web3forms.com/submit',FORM_KEY='37f7043d-a903-45b8-a533-f929752082d5';
+const LIVE=/(^|\.)midwesttintdetail\.com$|\.vercel\.app$/.test(location.hostname);
 const CB='<div class="callbox"><span class="cb-i" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1.9.4 1.8.7 2.7a2 2 0 01-.5 2.1L8 9.8a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.9.3 1.8.6 2.7.7a2 2 0 011.7 2z"/></svg></span><p><b>Expect a call from us.</b> You\'ll be receiving a phone call from <a href="tel:+13137290005">(313) 729-0005</a> shortly to go over your quote. Keep an eye out for our call!</p></div>';
 const done=(name,note)=>{qf.innerHTML='<p class="mono q">Thanks, '+name.replace(/[<>&"]/g,'')+'! We got your request.</p>'+CB+(note?'<p class="mono" style="margin-top:16px;color:var(--mu);font-size:11px">'+note+'</p>':'');qf.scrollIntoView({block:'start'})};
 nx.addEventListener('click',async()=>{if(!valid())return;if(step<LAST){step++;qs.textContent='';show();return}
-if(val('f-hp'))return;
+if(val('f-hp')){done(val('f-name'));return}
 const data={services:O1.filter(o=>picked().includes(o[0])).map(o=>o[1]).join(', '),vehicle:val('f-car'),first_name:val('f-name'),phone:val('f-phone'),page:location.href.split('?')[0]};
+const payload={access_key:FORM_KEY,subject:'New quote request: '+data.first_name+' · '+data.vehicle,from_name:'Midwest Tint & Detail website',botcheck:'',Services:data.services,Vehicle:data.vehicle,'First name':data.first_name,Phone:data.phone,Page:data.page};
 qs.style.color='var(--b)';
-if(!FORM_URL){done(data.first_name,'Preview only: this form gets connected to the shop inbox when the site goes live. Nothing was sent.');return}
+if(!LIVE){done(data.first_name,'Preview only: requests are sent from the live site at midwesttintdetail.com. Nothing was sent.');return}
 nx.disabled=true;qs.textContent='Sending…';
-try{const r=await fetch(FORM_URL,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data)});if(!r.ok)throw 0;
+try{const r=await fetch(FORM_URL,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(payload)});const j=await r.json().catch(()=>({}));if(!r.ok||j.success===false)throw 0;
 done(data.first_name)}
 catch(e){qs.style.color='#ff8a8a';qs.textContent='That didn’t go through. Please call or text us at (313) 729-0005.';nx.disabled=false}});
 bk.addEventListener('click',()=>{if(step>0){step--;qs.textContent='';show()}});
