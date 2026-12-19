@@ -77,12 +77,12 @@ const KNOWN=new Set(["are-coatings-permanent", "automotive-tint-warranty-guide-m
 const q=new URLSearchParams(location.search),post=q.get('post');
 if(post&&KNOWN.has(post)){location.replace(B+post);return}
 if(post&&DROP.has(post)){history.replaceState(null,'',location.pathname)}
-const single=!!post&&!DROP.has(post),sec=document.getElementById('soro-sec'),box=document.getElementById('soro-blog');
-if(single){sec.hidden=false;document.getElementById('lib').hidden=true;document.getElementById('soro-lab').hidden=true}
+const sec=document.getElementById('soro-sec'),box=document.getElementById('soro-blog'),lib=document.getElementById('lib'),lab=document.getElementById('soro-lab');
 const tidy=()=>{let shown=0;
  box.querySelectorAll('.soro-blog-card[data-slug]').forEach(c=>{const s=c.dataset.slug;if(KNOWN.has(s)||DROP.has(s)){c.hidden=true;c.style.display='none'}else shown++});
  box.querySelectorAll('a[href*="post="]').forEach(a=>{const s=new URL(a.href,location.href).searchParams.get('post');if(s&&KNOWN.has(s))a.href=B+s});
- if(!single)sec.hidden=!shown};
+ const list=!!box.querySelector('.soro-blog-list'),art=!list&&!!box.querySelector('.soro-blog-content *');
+ if(art){sec.hidden=false;lib.hidden=true;lab.hidden=true}else{lib.hidden=false;lab.hidden=false;sec.hidden=!shown}};
 new MutationObserver(tidy).observe(box,{childList:true,subtree:true})})();
 </script>
 <script src="https://app.trysoro.com/api/embed/88e588fb-3c38-44ad-a48b-a35ff876404d" defer></script>
