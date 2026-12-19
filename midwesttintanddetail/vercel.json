@@ -1,0 +1,976 @@
+{
+  "framework": null,
+  "buildCommand": null,
+  "installCommand": null,
+  "outputDirectory": ".",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/window-tinting/plymouth",
+      "destination": "/service-areas/plymouth-mi",
+      "permanent": true
+    },
+    {
+      "source": "/window-tinting/canton",
+      "destination": "/service-areas/canton-mi",
+      "permanent": true
+    },
+    {
+      "source": "/window-tinting/northville",
+      "destination": "/service-areas/northville-mi",
+      "permanent": true
+    },
+    {
+      "source": "/window-tinting/novi",
+      "destination": "/service-areas/novi-mi",
+      "permanent": true
+    },
+    {
+      "source": "/window-tinting/livonia",
+      "destination": "/service-areas/livonia-mi",
+      "permanent": true
+    },
+    {
+      "source": "/window-tinting/westland",
+      "destination": "/service-areas/westland-mi",
+      "permanent": true
+    },
+    {
+      "source": "/window-tinting/troy",
+      "destination": "/service-areas",
+      "permanent": true
+    },
+    {
+      "source": "/window-tinting",
+      "destination": "/ceramic-window-tint",
+      "permanent": true
+    },
+    {
+      "source": "/gallery",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/about",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/contact",
+      "destination": "/?go=quote",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "suv-cabin-heat-reduction-ceramic-tint"
+        }
+      ],
+      "destination": "/blog/suv-cabin-heat-reduction-ceramic-tint",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "dyed-film-versus-ceramic-tint"
+        }
+      ],
+      "destination": "/blog/dyed-film-versus-ceramic-tint",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "can-ceramic-tint-reduce-glare"
+        }
+      ],
+      "destination": "/blog/can-ceramic-tint-reduce-glare",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "why-tint-turns-purple"
+        }
+      ],
+      "destination": "/blog/why-tint-turns-purple",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "northville-ceramic-tint-guide"
+        }
+      ],
+      "destination": "/blog/northville-ceramic-tint-guide",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "tint-warranty-review"
+        }
+      ],
+      "destination": "/blog/tint-warranty-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "best-ceramic-tint-shades"
+        }
+      ],
+      "destination": "/blog/best-ceramic-tint-shades",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "ceramic-tint-signal-safety-guide"
+        }
+      ],
+      "destination": "/blog/ceramic-tint-signal-safety-guide",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "how-to-prep-for-tinting"
+        }
+      ],
+      "destination": "/blog/how-to-prep-for-tinting",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "tint-uv-protection-metro-detroit-cars"
+        }
+      ],
+      "destination": "/blog/tint-uv-protection-metro-detroit-cars",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "how-to-avoid-tint-peeling"
+        }
+      ],
+      "destination": "/blog/how-to-avoid-tint-peeling",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "metalized-tint-versus-ceramic-film"
+        }
+      ],
+      "destination": "/blog/metalized-tint-versus-ceramic-film",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "can-ceramic-tint-prevent-fading"
+        }
+      ],
+      "destination": "/blog/can-ceramic-tint-prevent-fading",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "heat-rejection-film-guide"
+        }
+      ],
+      "destination": "/blog/heat-rejection-film-guide",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "tint-shades"
+        }
+      ],
+      "destination": "/blog/tint-shades",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "black-paint-transformation-ceramic-window-tint"
+        }
+      ],
+      "destination": "/blog/black-paint-transformation-ceramic-window-tint",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "how-to-choose-tint-shade"
+        }
+      ],
+      "destination": "/blog/how-to-choose-tint-shade",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "best-tint-for-leather-interiors"
+        }
+      ],
+      "destination": "/blog/best-tint-for-leather-interiors",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "dealer-tint-versus-professional-installation"
+        }
+      ],
+      "destination": "/blog/dealer-tint-versus-professional-installation",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "daily-driver-detailing-guide"
+        }
+      ],
+      "destination": "/blog/daily-driver-detailing-guide",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "tint-shade-comparison-cars-suvs"
+        }
+      ],
+      "destination": "/blog/tint-shade-comparison-cars-suvs",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "five-reasons-choose-ceramic-tint"
+        }
+      ],
+      "destination": "/blog/five-reasons-choose-ceramic-tint",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "paint-hologram-causes"
+        }
+      ],
+      "destination": "/blog/paint-hologram-causes",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "tint-heat-test"
+        }
+      ],
+      "destination": "/blog/tint-heat-test",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "how-to-compare-tint-warranties"
+        }
+      ],
+      "destination": "/blog/how-to-compare-tint-warranties",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "coating-results-ceramic-window-tint"
+        }
+      ],
+      "destination": "/blog/coating-results-ceramic-window-tint",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "nano-ceramic-vs-metallic-tint"
+        }
+      ],
+      "destination": "/blog/nano-ceramic-vs-metallic-tint",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "nano-ceramic-review-premium-tint-worth-it"
+        }
+      ],
+      "destination": "/blog/nano-ceramic-review-premium-tint-worth-it",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "how-to-evaluate-tint-installers"
+        }
+      ],
+      "destination": "/blog/how-to-evaluate-tint-installers",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "tint-heat-reduction"
+        }
+      ],
+      "destination": "/blog/tint-heat-reduction",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "top-tint-options-for-suvs"
+        }
+      ],
+      "destination": "/blog/top-tint-options-for-suvs",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "how-to-remove-water-spots-from-car-windows"
+        }
+      ],
+      "destination": "/blog/how-to-remove-water-spots-from-car-windows",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "what-ceramic-window-film-does-for-your-car"
+        }
+      ],
+      "destination": "/blog/what-ceramic-window-film-does-for-your-car",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "are-coatings-permanent"
+        }
+      ],
+      "destination": "/blog/are-coatings-permanent",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "automotive-tint-warranty-guide-michigan-drivers"
+        }
+      ],
+      "destination": "/blog/automotive-tint-warranty-guide-michigan-drivers",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "window-tint-vs-sunshade"
+        }
+      ],
+      "destination": "/blog/window-tint-vs-sunshade",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "car-tint-keeps-cabin-cooler"
+        }
+      ],
+      "destination": "/blog/car-tint-keeps-cabin-cooler",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "quality-tint-installation"
+        }
+      ],
+      "destination": "/blog/quality-tint-installation",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "detailing-odor-removal-fresher-cabin"
+        }
+      ],
+      "destination": "/blog/detailing-odor-removal-fresher-cabin",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "factory-privacy-glass-comparison"
+        }
+      ],
+      "destination": "/blog/factory-privacy-glass-comparison",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "how-to-choose-coating-package-car-windows"
+        }
+      ],
+      "destination": "/blog/how-to-choose-coating-package-car-windows",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "coating-durability-review-ceramic-window-tint"
+        }
+      ],
+      "destination": "/blog/coating-durability-review-ceramic-window-tint",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "coating-cure-time-window-tint-cure-time"
+        }
+      ],
+      "destination": "/blog/coating-cure-time-window-tint-cure-time",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "best-ways-to-protect-paint"
+        }
+      ],
+      "destination": "/blog/best-ways-to-protect-paint",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "how-to-clean-tinted-windows"
+        }
+      ],
+      "destination": "/blog/how-to-clean-tinted-windows",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "why-tint-bubbles-form"
+        }
+      ],
+      "destination": "/blog/why-tint-bubbles-form",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "benefits-of-window-tint"
+        }
+      ],
+      "destination": "/blog/benefits-of-window-tint",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "benefits-of-ceramic-window-tint"
+        }
+      ],
+      "destination": "/blog/benefits-of-ceramic-window-tint",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "infrared-blocking-window-tint"
+        }
+      ],
+      "destination": "/blog/infrared-blocking-window-tint",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "ceramic-window-tint"
+        }
+      ],
+      "destination": "/blog/ceramic-window-tint",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "how-to-maintain-ceramic-coating"
+        }
+      ],
+      "destination": "/blog/how-to-maintain-ceramic-coating",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "what-shade-tint-is-legal-michigan"
+        }
+      ],
+      "destination": "/blog/what-shade-tint-is-legal-michigan",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "paint-correction-vs-detailing"
+        }
+      ],
+      "destination": "/blog/paint-correction-vs-detailing",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "premium-window-tint-benefits"
+        }
+      ],
+      "destination": "/blog/premium-window-tint-benefits",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "how-to-protect-car-interior"
+        }
+      ],
+      "destination": "/blog/how-to-protect-car-interior",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "owner-installed-window-tint-quality"
+        }
+      ],
+      "destination": "/blog/owner-installed-window-tint-quality",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "clear-bra-or-ceramic-coating"
+        }
+      ],
+      "destination": "/blog/clear-bra-or-ceramic-coating",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "ceramic-tint-before-and-after"
+        }
+      ],
+      "destination": "/blog/ceramic-tint-before-and-after",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "how-to-choose-ceramic-tint-for-your-car"
+        }
+      ],
+      "destination": "/blog/how-to-choose-ceramic-tint-for-your-car",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "ceramic-coating-vs-wax"
+        }
+      ],
+      "destination": "/blog/ceramic-coating-vs-wax",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "what-does-ceramic-coating-do-for-your-car"
+        }
+      ],
+      "destination": "/blog/what-does-ceramic-coating-do-for-your-car",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "paint-correction-before-ceramic-coating"
+        }
+      ],
+      "destination": "/blog/paint-correction-before-ceramic-coating",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "can-paint-correction-remove-scratches"
+        }
+      ],
+      "destination": "/blog/can-paint-correction-remove-scratches",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "paint-correction-swirl-marks-removal"
+        }
+      ],
+      "destination": "/blog/paint-correction-swirl-marks-removal",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "window-tint-legal-limits-michigan"
+        }
+      ],
+      "destination": "/blog/window-tint-legal-limits-michigan",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "window-tint-lifetime-warranty-explained"
+        }
+      ],
+      "destination": "/blog/window-tint-lifetime-warranty-explained",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "best-tint-shade-for-privacy-on-your-car"
+        }
+      ],
+      "destination": "/blog/best-tint-shade-for-privacy-on-your-car",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "does-ceramic-tint-affect-cell-signal"
+        }
+      ],
+      "destination": "/blog/does-ceramic-tint-affect-cell-signal",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "does-ceramic-tint-block-uv-rays"
+        }
+      ],
+      "destination": "/blog/does-ceramic-tint-block-uv-rays",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "ceramic-tint-heat-rejection-benefits"
+        }
+      ],
+      "destination": "/blog/ceramic-tint-heat-rejection-benefits",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "how-does-ceramic-window-tint-work"
+        }
+      ],
+      "destination": "/blog/how-does-ceramic-window-tint-work",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "query",
+          "key": "post",
+          "value": "is-ceramic-tint-worth-it"
+        }
+      ],
+      "destination": "/blog/is-ceramic-tint-worth-it",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/images/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=2592000, stale-while-revalidate=86400"
+        }
+      ]
+    },
+    {
+      "source": "/fonts/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/(logo.png|logo-240.webp|logo-600.webp|favicon.png|favicon.ico|favicon-96.png|apple-touch-icon.png|icon-192.png|icon-512.png|icon-maskable-512.png|site.webmanifest)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=2592000, stale-while-revalidate=86400"
+        }
+      ]
+    },
+    {
+      "source": "/css/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400, stale-while-revalidate=604800"
+        }
+      ]
+    },
+    {
+      "source": "/blog/posts.json",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=3600, stale-while-revalidate=86400"
+        }
+      ]
+    }
+  ]
+}
