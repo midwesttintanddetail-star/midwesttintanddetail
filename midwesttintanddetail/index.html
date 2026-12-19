@@ -446,7 +446,7 @@ details p{color:#3b4656;max-width:46em}
 
 <style>
 footer{position:relative;overflow:hidden;background:#05070b;border-top:2px solid var(--b);padding:70px 0 30px;color:var(--sub)}
-footer .big{position:absolute;left:-1%;bottom:-6%;font-size:clamp(140px,24vw,340px);color:rgba(255,255,255,.035);pointer-events:none;white-space:nowrap}
+footer .big::before{content:"Midwest"}footer .big{position:absolute;left:-1%;bottom:-6%;font-size:clamp(140px,24vw,340px);color:rgba(255,255,255,.035);pointer-events:none;white-space:nowrap}
 footer .g{position:relative;display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:36px}
 footer .lgf{height:54px;width:auto;margin-bottom:18px}
 footer h3{margin:0 0 16px;color:var(--mu);font-size:11px}
@@ -484,7 +484,7 @@ footer .bot{position:relative;display:flex;justify-content:space-between;gap:16p
 </style>
 </main>
 <footer>
-  <div class="dsp big" aria-hidden="true">Midwest</div>
+  <div class="dsp big" aria-hidden="true"></div>
   <div class="w">
     <div class="g">
       <div><img class="lgf" src="logo-160.webp" srcset="logo-160.webp 160w, logo-320.webp 320w" sizes="132px" alt="Midwest Tint &amp; Detail" width="132" height="54" loading="lazy" decoding="async"><p>Ceramic window tint, ceramic coating, paint correction, PPF and detailing in Plymouth, MI. Lifetime warranty on tint. Serving metro Detroit.</p><p class="mono" style="font-size:11px;letter-spacing:.14em"><span class="st">★★★★★</span> 5.0 · 300+ reviews</p></div>
