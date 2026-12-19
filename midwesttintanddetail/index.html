@@ -616,7 +616,7 @@ if(location.hash){history.replaceState(null,'',location.pathname+location.search
 const toTop=()=>window.scrollTo(0,0);
 /* links from the service and city pages open the quote form: index.html?go=quote&service=tint */
 const qp=new URLSearchParams(location.search);
-if(qp.get('go')==='quote'){const sv=qp.get('service'),x=sv&&document.getElementById(sv);if(x&&x.type==='checkbox')x.checked=true;history.replaceState(null,'',location.pathname);const toQ=()=>{const q=document.getElementById('qf');if(q)q.scrollIntoView({block:'start'})};toQ();addEventListener('load',toQ);addEventListener('pageshow',toQ)}
+if(qp.get('go')==='quote'){const sv=qp.get('service'),x=sv&&document.getElementById(sv);if(x&&x.type==='checkbox'){x.checked=true;x.dispatchEvent(new Event('change',{bubbles:true}))}history.replaceState(null,'',location.pathname);const toQ=()=>{const q=document.getElementById('qf');if(q)q.scrollIntoView({block:'start'})};toQ();addEventListener('load',toQ);addEventListener('pageshow',toQ)}
 else{toTop();addEventListener('load',toTop);addEventListener('pageshow',toTop)}
 document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;const id=a.getAttribute('href').slice(1);const t=id?document.getElementById(id==='quote'?'qf':id):null;e.preventDefault();if(t)t.scrollIntoView({behavior:'smooth',block:'start'});else toTop()});
 </script>
