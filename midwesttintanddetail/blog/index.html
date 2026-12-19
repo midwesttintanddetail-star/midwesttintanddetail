@@ -46,7 +46,11 @@
     <h1 class="dsp"><span>Blog</span> <span class="b">tint and car care tips.</span></h1>
     <p class="lede">Straight answers about ceramic window tint, coatings, paint protection film and detailing from our shop in Plymouth, MI.</p>
   </div></section>
-<section class="sec bl"><div class="w">
+<section class="sec soro-sec" id="soro-sec" hidden><div class="w">
+  <p class="lab mono" id="soro-lab">Newest articles</p>
+  <div id="soro-blog"></div>
+</div></section>
+<section class="sec bl" id="lib"><div class="w">
   <div id="posts" class="pg" aria-live="polite"></div>
   <div id="empty" class="empty"><p class="mono k">Coming soon</p><h2 class="dsp">New articles are on the way.</h2><p>In the meantime, read about our <a href="../ceramic-window-tint.html">ceramic window tint</a>, <a href="../ceramic-coating.html">ceramic coating</a>, <a href="../paint-protection-film.html">paint protection film</a>, <a href="../paint-correction.html">paint correction</a> and <a href="../detailing.html">detailing</a>.</p></div>
 </div></section>
@@ -65,14 +69,32 @@
     <div class="bot mono"><span>© 2026 Midwest Tint &amp; Detail</span><span>Ceramic tint · Plymouth, MI</span></div>
   </div>
 </footer>
+<style>#soro-blog .soro-blog,#soro-blog .soro-blog[data-theme]{--soro-bg:transparent;--soro-text:#fff;--soro-text-secondary:#c8d0da;--soro-text-muted:#768396;--soro-border:rgba(255,255,255,.1);--soro-border-hover:#00aef9;--soro-card-bg:#0b1320;--soro-hover-bg:#0e1a2a;--soro-link:#00aef9;--soro-shadow:none;font-family:Inter,sans-serif}#soro-blog .soro-blog-card{border-radius:20px}#soro-blog .soro-blog-pager{display:none}#soro-blog .soro-blog-card-title,#soro-blog h1{font-family:Archivo,sans-serif;font-style:italic;font-stretch:72%;text-transform:uppercase}.soro-sec{background:var(--ink)}.soro-sec+.bl{padding-top:0}</style>
+<script>
+/* Soro embed: shows only articles that are not already pages on this site, and never the ones left off on purpose */
+(()=>{const B=/\/blog$/.test(location.pathname)?location.pathname+'/':location.pathname.replace(/[^/]*$/,'');
+const KNOWN=new Set(["are-coatings-permanent", "automotive-tint-warranty-guide-michigan-drivers", "benefits-of-ceramic-window-tint", "benefits-of-window-tint", "best-ceramic-tint-shades", "best-tint-for-leather-interiors", "best-tint-shade-for-privacy-on-your-car", "best-ways-to-protect-paint", "black-paint-transformation-ceramic-window-tint", "can-ceramic-tint-prevent-fading", "can-ceramic-tint-reduce-glare", "can-paint-correction-remove-scratches", "car-tint-keeps-cabin-cooler", "ceramic-coating-vs-wax", "ceramic-tint-before-and-after", "ceramic-tint-heat-rejection-benefits", "ceramic-tint-signal-safety-guide", "ceramic-window-tint", "clear-bra-or-ceramic-coating", "coating-cure-time-window-tint-cure-time", "coating-durability-review-ceramic-window-tint", "coating-results-ceramic-window-tint", "daily-driver-detailing-guide", "dealer-tint-versus-professional-installation", "detailing-odor-removal-fresher-cabin", "does-ceramic-tint-affect-cell-signal", "does-ceramic-tint-block-uv-rays", "dyed-film-versus-ceramic-tint", "factory-privacy-glass-comparison", "five-reasons-choose-ceramic-tint", "heat-rejection-film-guide", "how-does-ceramic-window-tint-work", "how-to-avoid-tint-peeling", "how-to-choose-ceramic-tint-for-your-car", "how-to-choose-coating-package-car-windows", "how-to-choose-tint-shade", "how-to-clean-tinted-windows", "how-to-compare-tint-warranties", "how-to-evaluate-tint-installers", "how-to-maintain-ceramic-coating", "how-to-prep-for-tinting", "how-to-protect-car-interior", "how-to-remove-water-spots-from-car-windows", "infrared-blocking-window-tint", "is-ceramic-tint-worth-it", "metalized-tint-versus-ceramic-film", "nano-ceramic-review-premium-tint-worth-it", "nano-ceramic-vs-metallic-tint", "northville-ceramic-tint-guide", "owner-installed-window-tint-quality", "paint-correction-before-ceramic-coating", "paint-correction-swirl-marks-removal", "paint-correction-vs-detailing", "paint-hologram-causes", "premium-window-tint-benefits", "quality-tint-installation", "suv-cabin-heat-reduction-ceramic-tint", "tint-heat-reduction", "tint-heat-test", "tint-shade-comparison-cars-suvs", "tint-shades", "tint-uv-protection-metro-detroit-cars", "tint-warranty-review", "top-tint-options-for-suvs", "what-ceramic-window-film-does-for-your-car", "what-does-ceramic-coating-do-for-your-car", "what-shade-tint-is-legal-michigan", "why-tint-bubbles-form", "why-tint-turns-purple", "window-tint-legal-limits-michigan", "window-tint-lifetime-warranty-explained", "window-tint-vs-sunshade"]),DROP=new Set(["best-car-protection-services", "best-plymouth-tint-shop", "best-tint-for-daily-drivers", "canton-ceramic-tint-installer", "canton-ceramic-window-tint-options", "carbon-tint-vs-ceramic", "ceramic-coating-vs-paint-sealant", "ceramic-tint-film-review", "ceramic-tint-installation-examples", "ceramic-tint-results", "ceramic-tint-vs-regular-tint", "ceramic-versus-carbon-tint", "ceramic-window-tinting-canton-mi", "ceramic-window-tinting-northville-mi", "ceramic-window-tinting-plymouth-mi", "downtown-plymouth-window-tint", "factory-glass-versus-ceramic-tint", "highest-rated-window-tint-shop-metro-detroit", "how-long-does-tint-take-on-a-car", "how-to-schedule-ceramic-tint", "paint-correction-cost-guide-michigan", "plymouth-ceramic-tint-installation", "premium-ceramic-window-tint-worth-it", "professional-tint-installer-reviews", "sedan-tint-vs-suv-tint", "tint-appointment-preparation", "tint-percentage-explained-michigan-drivers", "tint-pricing-guide-ceramic-window-film", "tint-transformations", "window-tint-in-ann-arbor", "window-tint-in-canton", "window-tint-in-northville", "window-tint-in-plymouth", "window-tint-in-troy"]);
+const q=new URLSearchParams(location.search),post=q.get('post');
+if(post&&KNOWN.has(post)){location.replace(B+post);return}
+if(post&&DROP.has(post)){history.replaceState(null,'',location.pathname)}
+const single=!!post&&!DROP.has(post),sec=document.getElementById('soro-sec'),box=document.getElementById('soro-blog');
+if(single){sec.hidden=false;document.getElementById('lib').hidden=true;document.getElementById('soro-lab').hidden=true}
+const tidy=()=>{let shown=0;
+ box.querySelectorAll('.soro-blog-card[data-slug]').forEach(c=>{const s=c.dataset.slug;if(KNOWN.has(s)||DROP.has(s)){c.hidden=true;c.style.display='none'}else shown++});
+ box.querySelectorAll('a[href*="post="]').forEach(a=>{const s=new URL(a.href,location.href).searchParams.get('post');if(s&&KNOWN.has(s))a.href=B+s});
+ if(!single)sec.hidden=!shown};
+new MutationObserver(tidy).observe(box,{childList:true,subtree:true})})();
+</script>
+<script src="https://app.trysoro.com/api/embed/88e588fb-3c38-44ad-a48b-a35ff876404d" defer></script>
 <script>
 /* lists posts from blog/posts.json: [{"slug","title","date":"YYYY-MM-DD","excerpt","image"}] newest first */
-fetch('posts.json',{cache:'no-store'}).then(r=>r.ok?r.json():[]).then(list=>{
+const B=/\/blog$/.test(location.pathname)?location.pathname+'/':location.pathname.replace(/[^/]*$/,'');
+fetch(B+'posts.json',{cache:'no-store'}).then(r=>r.ok?r.json():[]).then(list=>{
   if(!Array.isArray(list)||!list.length)return;
   list.sort((a,b)=>String(b.date).localeCompare(String(a.date)));
   const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
   const fmt=d=>{const t=new Date(d+'T12:00:00');return isNaN(t)?esc(d):t.toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'})};
-  document.getElementById('posts').innerHTML=list.map(p=>`<a class="pc" href="${esc(p.slug)}/index.html">${p.image?`<img src="${esc(p.image)}" alt="" width="800" height="600" loading="lazy" decoding="async">`:''}<time class="mono" datetime="${esc(p.date)}">${fmt(p.date)}</time><b>${esc(p.title)}</b><i>${esc(p.excerpt)}</i></a>`).join('');
+  document.getElementById('posts').innerHTML=list.map(p=>`<a class="pc" href="${B}${esc(p.slug)}">${p.image?`<img src="${esc(p.image)}" alt="" width="800" height="600" loading="lazy" decoding="async">`:''}<time class="mono" datetime="${esc(p.date)}">${fmt(p.date)}</time><b>${esc(p.title)}</b><i>${esc(p.excerpt)}</i></a>`).join('');
   document.getElementById('empty').hidden=true;
 }).catch(()=>{});
 </script>
