@@ -67,6 +67,30 @@
     {
      "type": "query",
      "key": "post",
+     "value": "ceramic-window-tinting-northville-mi"
+    }
+   ],
+   "destination": "/service-areas/northville-mi",
+   "permanent": true
+  },
+  {
+   "source": "/blog",
+   "has": [
+    {
+     "type": "query",
+     "key": "post",
+     "value": "window-tint-in-northville"
+    }
+   ],
+   "destination": "/service-areas/northville-mi",
+   "permanent": true
+  },
+  {
+   "source": "/blog",
+   "has": [
+    {
+     "type": "query",
+     "key": "post",
      "value": "suv-cabin-heat-reduction-ceramic-tint"
     }
    ],
